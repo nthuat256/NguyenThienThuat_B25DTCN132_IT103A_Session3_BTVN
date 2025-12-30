@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng ký sinh viên mới</title>
+</head>
+<body>
+
+<form action="#" method="post">
+    <table cellpadding="6" cellspacing="0">
+        <tr>
+            <td>Họ và tên:</td>
+            <td><input type="text" name="fullname"></td>
+        </tr>
+
+        <tr>
+            <td>Email:</td>
+            <td><input type="email" name="email"></td>
+        </tr>
+
+        <tr>
+            <td>Ngày sinh:</td>
+            <td><input type="date" name="birthday"></td>
+        </tr>
+
+        <tr>
+            <td>Giới tính:</td>
+            <td>
+                <input type="radio" name="gender" value="nam"> Nam
+                <input type="radio" name="gender" value="nu"> Nữ
+            </td>
+        </tr>
+
+        <tr>
+            <td>Số điện thoại:</td>
+            <td><input type="tel" name="phone"></td>
+        </tr>
+
+        <tr>
+            <td>Chuyên ngành:</td>
+            <td><input type="text" name="major"></td>
+        </tr>
+
+        <tr>
+            <td>Năm nhập học:</td>
+            <td><input type="number" name="year"></td>
+        </tr>
+
+        <tr>
+            <td>Điểm GPA:</td>
+            <td><input type="number" step="0.01" name="gpa"></td>
+        </tr>
+
+        <tr>
+            <td>Địa chỉ:</td>
+            <td>
+                <textarea name="address" rows="3" cols="30"></textarea>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Lớp học:</td>
+            <td>
+                <select name="class">
+                    <option>Lớp 1</option>
+                    <option>Lớp 2</option>
+                    <option>Lớp 3</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Ngày đăng ký học:</td>
+            <td><input type="datetime-local" name="register_date"></td>
+        </tr>
+
+        <tr>
+            <td>
+                <input type="submit" value="Gửi thông tin">
+            </td>
+        </tr>
+    </table>
+</form>
+</body>
+</html>

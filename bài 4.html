@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Thông tin căn cước công dân</title>
+</head>
+<body>
+
+<form action="#" method="post">
+    <table cellpadding="6" cellspacing="0">
+        <tr>
+            <td>Họ và tên:</td>
+            <td><input type="text" name="fullname"></td>
+        </tr>
+
+        <tr>
+            <td>Ngày sinh:</td>
+            <td><input type="date" name="birthday"></td>
+        </tr>
+
+        <tr>
+            <td>Giới tính:</td>
+            <td>
+                <input type="radio" name="gender" value="nam"> Nam
+                <input type="radio" name="gender" value="nu"> Nữ
+            </td>
+        </tr>
+
+        <tr>
+            <td>Số căn cước công dân:</td>
+            <td><input type="text" name="cccd"></td>
+        </tr>
+
+        <tr>
+            <td>Ngày cấp:</td>
+            <td><input type="date" name="issue_date"></td>
+        </tr>
+
+        <tr>
+            <td>Nơi cấp:</td>
+            <td><input type="text" name="issue_place"></td>
+        </tr>
+
+        <tr>
+            <td>Số điện thoại:</td>
+            <td><input type="tel" name="phone"></td>
+        </tr>
+
+        <tr>
+            <td>Email:</td>
+            <td><input type="email" name="email"></td>
+        </tr>
+
+        <tr>
+            <td>Địa chỉ thường trú:</td>
+            <td>
+                <textarea name="permanent_address" rows="3" cols="30"></textarea>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Địa chỉ tạm trú:</td>
+            <td>
+                <textarea name="temporary_address" rows="3" cols="30"></textarea>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Loại căn cước công dân:</td>
+            <td>
+                <input type="radio" name="cccd_type" value="moi"> Căn cước công dân mới
+                <input type="radio" name="cccd_type" value="cu"> Căn cước công dân cũ
+            </td>
+        </tr>
+
+        <tr>
+            <td>Dân tộc:</td>
+            <td><input type="text" name="ethnic"></td>
+        </tr>
+
+        <tr>
+            <td>Tôn giáo:</td>
+            <td><input type="text" name="religion"></td>
+        </tr>
+
+        <tr>
+            <td>Quốc tịch:</td>
+            <td><input type="text" name="nationality" value="Việt Nam"></td>
+        </tr>
+
+        <tr>
+            <td>Họ tên cha/mẹ:</td>
+            <td><input type="text" name="parent_name"></td>
+        </tr>
+
+        <tr>
+            <td>Số CMND/CCCD của cha/mẹ:</td>
+            <td><input type="text" name="parent_id"></td>
+        </tr>
+
+        <tr>
+            <td>Tỉnh/Thành phố:</td>
+            <td>
+                <select name="province">
+                    <option>Chọn Tỉnh/Thành phố</option>
+                    <option>Hà Nội</option>
+                    <option>TP. Hồ Chí Minh</option>
+                    <option>Đà Nẵng</option>
+                    <option>Ninh Bình</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <input type="submit" value="Gửi thông tin">
+            </td>
+        </tr>
+    </table>
+</form>
+
+</body>
+</html>
